@@ -41,6 +41,7 @@
 #include <list>
 
 class vtkMRMLIGTLQueryNode;
+class vtkCriticalSection;
 class vtkSlicerOpenIGTLinkCommand;
 
 typedef void* IGTLDevicePointer;

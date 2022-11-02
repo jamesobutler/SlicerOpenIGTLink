@@ -59,6 +59,7 @@ Version:   $Revision: 1.2 $
 #include <vtkImageData.h>
 #include <vtkMatrix3x3.h>
 #include <vtkMatrix4x4.h>
+#include <vtkCriticalSection.h>
 #include <vtkPolyData.h>
 #include <vtkTimerLog.h>
 #include <vtkWeakPointer.h>
